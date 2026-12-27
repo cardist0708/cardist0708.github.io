@@ -1,10 +1,11 @@
 title: Snacky Uncle
-tagline: Korean snacks, beer, and everyday eats — explained like a friendly uncle.
+tagline: Korean snacks, beer, and everyday eats.
 description: >-
   Snacky Uncle is a warm, easygoing English blog for anyone curious about Korea:
   convenience store snacks, cold beer, and local eats that ordinary Koreans
   actually enjoy. Written by one snack-loving Korean uncle.
-author: Snacky Uncle
+author:
+  name: Snacky Uncle
 lang: en
 timezone: Asia/Seoul
 url: "https://cardist0708.github.io"
@@ -25,8 +26,6 @@ plugins:
 
 # jekyll-seo-tag / social preview basics
 logo: /assets/images/favicon.svg
-twitter:
-  card: summary
 social:
   name: Snacky Uncle
   links:
@@ -38,7 +37,6 @@ defaults:
       type: posts
     values:
       layout: post
-      author: Snacky Uncle
 
 exclude:
   - README.md
