@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="hero-eyebrow">An ordinary Korean uncle's snack diary</p>
+    <h1 class="hero-title">Snacky Uncle</h1>
+    <p class="hero-lead">
+      Hello! I'm Snacky Uncle — a regular Korean guy who loves convenience store
+      snacks, cheap cold beer, and the little local places near home. Here I share
+      what's actually worth picking up, in plain and friendly English.
+    </p>
+    <div class="hero-chips" aria-label="Categories">
+      <a class="chip chip-snacks" href="{{ '/categories/snacks/' | relative_url }}">🍪 Snacks</a>
+      <a class="chip chip-beer" href="{{ '/categories/beer/' | relative_url }}">🍺 Beer</a>
+      <a class="chip chip-eats" href="{{ '/categories/local-eats/' | relative_url }}">🍜 Local Eats</a>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">Latest posts</h2>
+      <a class="section-link" href="{{ '/feed.xml' | relative_url }}">RSS feed <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="post-list">
+      {% for post in site.posts %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
+
+    {% if site.posts.size == 0 %}
+      <p class="empty-note">No posts yet — the first snack review is on its way!</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="home-section home-about">
+  <div class="wrap about-card">
+    <h2 class="section-title">Who is Snacky Uncle?</h2>
+    <p>
+      Just your average uncle next door who has spent many evenings taste-testing
+      chips, crackers, and budget beers so you don't have to guess. No fancy words,
+      no paid reviews — only honest snack notes and a friendly nudge toward the
+      right shelf.
+    </p>
+    <a class="button-link" href="{{ '/about/' | relative_url }}">Read the full story</a>
+  </div>
+</section>

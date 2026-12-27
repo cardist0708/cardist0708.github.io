@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span aria-hidden="true">🍪</span> <strong>{{ site.title }}</strong>
+      <p>{{ site.tagline }}</p>
+    </div>
+    <div class="footer-links">
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a>
+      <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a>
+    </div>
+    <p class="footer-copy">© {{ site.time | date: "%Y" }} Snacky Uncle · Made with snacks and a cold beer in Korea.</p>
+  </div>
+</footer>

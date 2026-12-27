@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<article class="post">
+  <div class="wrap post-wrap">
+    <header class="post-header">
+      <div class="post-card-meta post-header-meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        {% for category in page.categories %}
+          {% assign cat_slug = category | downcase | replace: ' ', '-' %}
+          <a class="tag" href="{{ '/categories/' | append: cat_slug | append: '/' | relative_url }}">{{ category }}</a>
+        {% endfor %}
+      </div>
+      <h1 class="post-title">{{ page.title }}</h1>
+      {% if page.description %}
+        <p class="post-subtitle">{{ page.description }}</p>
+      {% endif %}
+      <p class="post-byline">Written by <strong>Snacky Uncle</strong></p>
+    </header>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+
+    <footer class="post-footer">
+      <div class="post-tags">
+        <span class="post-tags-label">Filed under:</span>
+        {% for category in page.categories %}
+          {% assign cat_slug = category | downcase | replace: ' ', '-' %}
+          <a class="tag" href="{{ '/categories/' | append: cat_slug | append: '/' | relative_url }}">{{ category }}</a>
+        {% endfor %}
+      </div>
+
+      <div class="post-share">
+        <a class="button-link" href="{{ '/about/' | relative_url }}">About Snacky Uncle</a>
+        <a class="button-link button-ghost" href="{{ '/' | relative_url }}">← All posts</a>
+      </div>
+
+      {% if page.previous or page.next %}
+      <nav class="post-nav" aria-label="More posts">
+        {% if page.previous %}
+          <a class="post-nav-item post-nav-prev" href="{{ page.previous.url | relative_url }}">
+            <span class="post-nav-label">← Previous post</span>
+            <span class="post-nav-title">{{ page.previous.title }}</span>
+          </a>
+        {% endif %}
+        {% if page.next %}
+          <a class="post-nav-item post-nav-next" href="{{ page.next.url | relative_url }}">
+            <span class="post-nav-label">Next post →</span>
+            <span class="post-nav-title">{{ page.next.title }}</span>
+          </a>
+        {% endif %}
+      </nav>
+      {% endif %}
+    </footer>
+  </div>
+</article>

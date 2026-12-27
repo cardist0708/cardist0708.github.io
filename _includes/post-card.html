@@ -1,0 +1,17 @@
+{% assign card_post = include.post %}
+<article class="post-card">
+  <div class="post-card-meta">
+    <time datetime="{{ card_post.date | date_to_xmlschema }}">{{ card_post.date | date: "%b %-d, %Y" }}</time>
+    {% for category in card_post.categories %}
+      {% assign cat_slug = category | downcase | replace: ' ', '-' %}
+      <a class="tag" href="{{ '/categories/' | append: cat_slug | append: '/' | relative_url }}">{{ category }}</a>
+    {% endfor %}
+  </div>
+  <h3 class="post-card-title">
+    <a href="{{ card_post.url | relative_url }}">{{ card_post.title }}</a>
+  </h3>
+  <p class="post-card-excerpt">
+    {% if card_post.description %}{{ card_post.description }}{% else %}{{ card_post.excerpt | strip_html | normalize_whitespace | truncate: 170 }}{% endif %}
+  </p>
+  <a class="read-more" href="{{ card_post.url | relative_url }}" aria-label="Read {{ card_post.title | escape }}">Read more <span aria-hidden="true">→</span></a>
+</article>
