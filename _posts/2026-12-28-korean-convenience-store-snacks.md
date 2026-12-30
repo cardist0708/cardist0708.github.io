@@ -80,3 +80,5 @@ That's all for the very first post here at **Snacky Uncle**. I plan to keep shar
 If you try any of these, I'd love to hear which one became your favorite. Until next time — grab a snack, crack a cold one, and enjoy Korea a little slower.
 
 — *Snacky Uncle* 🍪🍺
+
+**Next up:** [5 Korean Convenience Store Beers, Explained by an Ordinary Uncle](/2026/12/30/korean-convenience-store-beers/) — the cold cans in the fridge next to the snack shelf.

@@ -78,4 +78,4 @@ So let me be your uncle again. These are five Korean beers I've bought countless
 
 That's the beer shelf, decoded. None of these will surprise a beer expert, but that's the point — they're everyday beers for everyday evenings, and every one of them goes down easy with a snack in hand.
 
-If you try one, tell me which one you'd buy again — and if you want a snack recommendation to go with it, the first post on this blog might help. Until next time — stay cool, stay hydrated, and enjoy Korea a little slower.
+If you try one, tell me which one you'd buy again — and if you want a snack recommendation to go with it, [the first post on this blog](/2026/12/28/korean-convenience-store-snacks/) might help. Until next time — stay cool, stay hydrated, and enjoy Korea a little slower.
